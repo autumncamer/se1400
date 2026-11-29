@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order Online | CinnaRolls</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="order.js" defer></script>
+</head>
+
+<body>
+    <div class="page-grid">
+        <header class="site-header">
+            <a class="wordmark" href="index.html" aria-label="CinnaRolls home">CinnaRolls <span>◎</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="site-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="flavors.html">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="recipes.html">Recipes</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <a class="location-link" href="locations.html">Find the nearest bakery</a>
+        </header>
+
+        <main class="order-main">
+            <section class="order-intro" aria-labelledby="order-title">
+                <p class="top-header">A little sweetness made easy</p>
+                <h1 id="order-title">Order your favorites.</h1>
+                <p>Fresh from our oven to your house. Choose pickup or delivery, then order away!</p>
+            </section>
+
+            <section class="fulfillment panel" aria-labelledby="fulfillment-title">
+                <div>
+                    <h2 id="fulfillment-title">How would you like your order?</h2>
+                </div>
+                <div class="fulfillment-options" role="group" aria-label="Choose pickup or delivery">
+                    <button class="fulfillment-option is-selected" type="button" data-fulfillment="pickup"
+                        aria-pressed="true">
+                        <span><strong>Pickup</strong><small>Fresh from the bakery</small></span>
+                    </button>
+                    <button class="fulfillment-option" type="button" data-fulfillment="delivery" aria-pressed="false">
+                        <span><strong>Delivery</strong><small>To your front door · $3.50</small></span>
+                    </button>
+                </div>
+                <div class="fulfillment-details">
+                    <label class="fulfillment-field" id="pickup-field" for="pickup-location">
+                        <span>Pickup location</span>
+                        <select id="pickup-location" name="pickupLocation">
+                            <option value="Downtown Bakery">Bakery 1 · 123 Fake Street</option>
+                            <option value="Sunset Bakery">Bakery 2 · 124 Fake Street</option>
+                            <option value="Red Rock Bakery">Bakery 3 · 125 Fake Street</option>
+                        </select>
+                    </label>
+                    <label class="fulfillment-field" id="delivery-field" for="delivery-address" hidden>
+                        <span>Delivery address</span>
+                        <input id="delivery-address" name="deliveryAddress" autocomplete="street-address"
+                            placeholder="Street address, city, ZIP" disabled>
+                    </label>
+                    <p class="order-note" id="fulfillment-note">Pickup is free. Choose a bakery and we'll let you know
+                        when it is ready.</p>
+                </div>
+            </section>
+
+            <div class="order-layout">
+                <section class="menu-panel panel" aria-labelledby="menu-title">
+                    <div class="menu-heading">
+                        <div>
+                            <p class="eyebrow">Baked fresh, every morning</p>
+                            <h2 id="menu-title">The Menu</h2>
+                        </div>
+                        <span class="menu-count">3 favorites</span>
+                    </div>
+                    <div class="order-menu">
+                        <article class="order-item">
+                            <img src="images/ClassicRolls.png" alt="Classic cinnamon rolls with cream cheese frosting">
+                            <div class="order-item-copy">
+                                <div class="order-item-title">
+                                    <h3>Classic</h3><span>$5.50</span>
+                                </div>
+                                <p>Our classic cinnamon swirl with rich cream cheese frosting.</p>
+                                <button class="add-button" type="button" data-add="classic">Add to order </button>
+                            </div>
+                        </article>
+                        <article class="order-item">
+                            <img class="maple-pecan-photo" src="images/PecanRoll.jpg"
+                                alt="Maple pecan cinnamon roll">
+                            <div class="order-item-copy">
+                                <div class="order-item-title">
+                                    <h3>Maple Pecan</h3><span>$6.50</span>
+                                </div>
+                                <p>Toasted pecans, real maple glaze, and delicious taste.</p>
+                                <button class="add-button" type="button" data-add="maple">Add to order </button>
+                            </div>
+                        </article>
+                        <article class="order-item">
+                            <img src="images/BerryRoll.jpg" alt="Berry cinnamon roll with raspberry glaze">
+                            <div class="order-item-copy">
+                                <div class="order-item-title">
+                                    <h3>Berry</h3><span>$6.50</span>
+                                </div>
+                                <p>A soft cinnamon roll finished with a nice raspberry glaze.</p>
+                                <button class="add-button" type="button" data-add="berry">Add to order </button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <aside class="checkout-panel panel" aria-labelledby="checkout-title">
+                    <div class="checkout-heading">
+                        <div>
+                            <p class="eyebrow">Almost there</p>
+                            <h2 id="checkout-title">Your order</h2>
+                        </div>
+                    </div>
+                    <div class="cart-items" id="cart-items" aria-live="polite">
+                        <p class="empty-cart">Your order is currently empty.</p>
+                    </div>
+                    <div class="order-totals" aria-live="polite">
+                        <div><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+                        <div><span>Delivery</span><span id="delivery-fee">Free</span></div>
+                        <div><span>Estimated tax</span><span id="tax">$0.00</span></div>
+                        <div class="total-row"><strong>Total</strong><strong id="total">$0.00</strong></div>
+                    </div>
+                    <form id="checkout-form">
+                        <p class="eyebrow">Your details</p>
+                        <label class="checkout-field" for="customer-name">
+                            <span>Name</span>
+                            <input id="customer-name" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="checkout-field" for="customer-email">
+                            <span>Email</span>
+                            <input id="customer-email" name="email" type="email" autocomplete="email" required>
+                        </label>
+                        <label class="checkout-field" for="pickup-time">
+                            <span id="time-label">Pickup time</span>
+                            <select id="pickup-time" name="time">
+                                <option>As soon as possible</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+                        <button class="place-order-button" type="submit">Place order </button>
+                        <p class="checkout-disclaimer">This is fake.</p>
+                        <p class="checkout-status" id="checkout-status" role="status" aria-live="polite"></p>
+                    </form>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="site-footer order-footer">
+            <div class="newsletter">
+                <h2>A little sweetness in your inbox.</h2>
+                <p>New rolls, fresh recipes, and notes from the bakery.</p>
+                <a class="back-home" href="index.html">Back to CinnaRolls home</a>
+            </div>
+            <nav class="footer-nav" aria-label="Explore">
+                <h2>Explore</h2>
+                <a href="flavors.html">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <div class="social-links">
+                <h2>Say hello</h2>
+                <a href="mailto:hello@cinnarolls.com">hello@cinnarolls.com</a>
+                <span>See you soon.</span>
+            </div>
+            <div class="legal">
+                <span>© 2026 CinnaRolls. Copyright stuff.</span>
+                <span>Made fresh in St. George.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

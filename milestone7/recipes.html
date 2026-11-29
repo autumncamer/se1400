@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Choose a CinnaRolls recipe.">
+    <title>Recipes | CinnaRolls</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="recipes.js" defer></script>
+</head>
+
+<body>
+    <div class="page-grid">
+        <header class="site-header">
+            <a class="wordmark" href="index.html" aria-label="CinnaRolls home">CinnaRolls <span>◎</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="site-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="flavors.html">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="recipes.html" aria-current="page">Recipes</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <a class="location-link" href="locations.html">Find the nearest bakery</a>
+        </header>
+
+        <main class="recipes-main">
+            <section class="recipe-hero" aria-labelledby="recipe-page-title">
+                <div>
+                    <p class="top-header">A little flour, a lot of love</p>
+                    <h1 id="recipe-page-title">Let's bake something lovely.</h1>
+                    <p>Pick a recipe from the list and we'll bring up everything you need to make it at home.</p>
+                </div>
+                <img src="images/BakedRolls.jpg" alt="Cinnamon rolls straight from the oven.">
+            </section>
+
+            <section class="recipe-picker panel" aria-labelledby="recipe-picker-title">
+                <div class="recipe-picker-copy">
+                    <p class="eyebrow">Your kitchen, your choice</p>
+                    <h2 id="recipe-picker-title">Which recipe would you like to make?</h2>
+                    <p>Choose a roll below. The recipe and baking steps will appear right here.</p>
+                </div>
+                <label class="recipe-select-field" for="recipe-select">
+                    <span>Select a recipe</span>
+                    <select id="recipe-select" name="recipe">
+                        <option value="" selected>Choose a recipe</option>
+                        <option value="classic">Classic Cinnamon Rolls</option>
+                        <option value="maple">Maple Pecan Rolls</option>
+                        <option value="berry">Berry Cinnamon Rolls</option>
+                    </select>
+                </label>
+            </section>
+
+            <section class="recipe-results" id="recipe-results" aria-live="polite" aria-label="Selected recipe">
+                <p class="recipe-prompt" id="recipe-prompt">Your recipe will appear below after you choose one.</p>
+
+                <article class="recipe-card" data-recipe="classic" aria-labelledby="classic-recipe-title" hidden>
+                    <img src="images/ClassicRoll.jpg" alt="Freshly baked classic cinnamon rolls.">
+                    <div class="recipe-card-copy">
+                        <p class="eyebrow">The cozy original</p>
+                        <h2 id="classic-recipe-title">Classic Cinnamon Rolls</h2>
+                        <p class="recipe-yield">Makes 8 rolls | About 2 hours, including rise time</p>
+                        <div class="recipe-columns">
+                            <div>
+                                <h3>Ingredients</h3>
+                                <ul>
+                                    <li>3 cups all-purpose flour, plus a little for rolling</li>
+                                    <li>3/4 cup warm milk</li>
+                                    <li>2 1/4 teaspoons active dry yeast</li>
+                                    <li>1/4 cup granulated sugar</li>
+                                    <li>1 large egg</li>
+                                    <li>1/4 cup melted butter</li>
+                                    <li>1/2 teaspoon salt</li>
+                                    <li>1/3 cup softened butter, 2/3 cup brown sugar, and 1 tablespoon cinnamon for
+                                        filling</li>
+                                    <li>4 ounces cream cheese, 2 tablespoons butter, and 1 cup powdered sugar for
+                                        frosting</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Steps</h3>
+                                <ol>
+                                    <li>Stir the yeast into warm milk with a teaspoon of sugar. Let it sit for about 5
+                                        minutes, until foamy.</li>
+                                    <li>Mix in the remaining sugar, egg, melted butter, salt, and flour. Knead until
+                                        smooth, then cover and let rise until doubled, about 60-90 minutes.</li>
+                                    <li>Roll the dough into a large rectangle. Spread with softened butter, then
+                                        sprinkle evenly with brown sugar and cinnamon. Roll up tightly and cut into 8
+                                        pieces.</li>
+                                    <li>Place in a greased baking dish, cover, and let rise for 30 minutes. Bake at
+                                        350°F (175°C) for 20-25 minutes, until golden.</li>
+                                    <li>Beat the cream cheese, butter, and powdered sugar until smooth. Spread over the
+                                        rolls while they're warm.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="recipe-card" data-recipe="maple" aria-labelledby="maple-recipe-title" hidden>
+                    <img src="images/PecanRoll.jpg" alt="Maple pecan cinnamon rolls with toasted pecans.">
+                    <div class="recipe-card-copy">
+                        <p class="eyebrow">Sweet, nutty, and cozy</p>
+                        <h2 id="maple-recipe-title">Maple Pecan Rolls</h2>
+                        <p class="recipe-yield">Makes 8 rolls · About 2 hours, including rise time</p>
+                        <div class="recipe-columns">
+                            <div>
+                                <h3>Ingredients</h3>
+                                <ul>
+                                    <li>1 batch of Classic Cinnamon Roll dough (3 cups flour, 3/4 cup warm milk, 2 1/4
+                                        teaspoons yeast, 1/4 cup sugar, 1 egg, 1/4 cup butter, and 1/2 teaspoon salt)
+                                    </li>
+                                    <li>1/3 cup softened butter</li>
+                                    <li>1/2 cup brown sugar</li>
+                                    <li>1 tablespoon ground cinnamon</li>
+                                    <li>3/4 cup chopped pecans, lightly toasted</li>
+                                    <li>1/2 cup powdered sugar</li>
+                                    <li>2 tablespoons pure maple syrup, plus more to taste</li>
+                                    <li>1-2 tablespoons milk</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Steps</h3>
+                                <ol>
+                                    <li>Prepare the dough: stir yeast into warm milk, wait 5 minutes, then mix with
+                                        sugar, egg, melted butter, salt, and flour. Knead until smooth and let rise
+                                        until doubled, about 60-90 minutes.</li>
+                                    <li>Roll dough into a large rectangle. Spread with softened butter, then cover with
+                                        brown sugar, cinnamon, and half the pecans.</li>
+                                    <li>Roll up the dough, cut into 8 pieces, and arrange in a greased baking dish.
+                                        Cover and let rise for 30 minutes.</li>
+                                    <li>Bake at 350°F (175°C) for 20-25 minutes, until golden. Let the rolls cool
+                                        slightly.</li>
+                                    <li>Whisk powdered sugar, maple syrup, and enough milk to make a pourable glaze.
+                                        Drizzle over the rolls and finish with the remaining pecans.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="recipe-card" data-recipe="berry" aria-labelledby="berry-recipe-title" hidden>
+                    <img src="images/BerryRoll.jpg" alt="Raspberry glazed berry cinnamon rolls.">
+                    <div class="recipe-card-copy">
+                        <p class="eyebrow">A bright berry twist</p>
+                        <h2 id="berry-recipe-title">Berry Cinnamon Rolls</h2>
+                        <p class="recipe-yield">Makes 8 rolls · About 2 1/4 hours, including rise time</p>
+                        <div class="recipe-columns">
+                            <div>
+                                <h3>Ingredients</h3>
+                                <ul>
+                                    <li>1 batch of Classic Cinnamon Roll dough (3 cups flour, 3/4 cup warm milk, 2 1/4
+                                        cup sugar, 1 egg, 1/4 cup butter, and 1/2 teaspoon salt)</li>
+                                    <li>1/3 cup softened butter</li>
+                                    <li>1/2 cup brown sugar</li>
+                                    <li>1 tablespoon ground cinnamon</li>
+                                    <li>3/4 cup raspberries, gently crushed</li>
+                                    <li>1 cup powdered sugar</li>
+                                    <li>2 tablespoons raspberry juice or milk</li>
+                                    <li>1 teaspoon lemon juice</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Steps</h3>
+                                <ol>
+                                    <li>Prepare the dough: stir yeast into warm milk, wait 5 minutes, then mix with
+                                        sugar, egg, melted butter, salt, and flour. Knead until smooth and let rise
+                                        until doubled, about 60-90 minutes.</li>
+                                    <li>Roll dough into a rectangle. Spread with softened butter, then sprinkle with
+                                        brown sugar and cinnamon. Scatter the crushed raspberries over the filling.</li>
+                                    <li>Roll up gently, cut into 8 pieces, and set in a greased baking dish. Cover and
+                                        let rise for 30 minutes.</li>
+                                    <li>Bake at 350°F (175°C) for 20-25 minutes, until puffed and golden. Cool for 10
+                                        minutes.</li>
+                                    <li>Whisk powdered sugar with raspberry juice or milk and lemon juice until smooth.
+                                        Drizzle over the warm rolls and enjoy.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="recipe-tip" aria-label="Baking tip">
+                <p class="eyebrow">A little tip from the bakery</p>
+                <p>For soft, tender rolls, add flour a little at a time and stop when the dough feels smooth and
+                    slightly tacky.</p>
+            </section>
+        </main>
+
+        <footer class="site-footer subpage-footer">
+            <div class="newsletter">
+                <h2>A little sweetness in your inbox.</h2>
+                <p>New rolls, fresh recipes, and notes from the bakery.</p>
+                <a class="back-home" href="index.html">Back to CinnaRolls home</a>
+            </div>
+            <nav class="footer-nav" aria-label="Explore">
+                <h2>Explore</h2>
+                <a href="flavors.html">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="recipes.html" aria-current="page">Recipes</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <div class="social-links">
+                <h2>Say hello</h2>
+                <a href="mailto:hello@cinnarolls.com">hello@cinnarolls.com</a>
+                <span>See you soon.</span>
+            </div>
+            <div class="legal">
+                <span>© 2026 CinnaRolls. Copyright stuff.</span>
+                <span>Made fresh in St. George.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

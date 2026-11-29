@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the CinnaRolls menu and learn about the ingredients.">
+    <title>Our Flavors | CinnaRolls</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <div class="page-grid">
+        <header class="site-header">
+            <a class="wordmark" href="index.html" aria-label="CinnaRolls home">CinnaRolls <span>◎</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="site-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="flavors.html" aria-current="page">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="recipes.html">Recipes</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <a class="location-link" href="locations.html">Find the nearest bakery</a>
+        </header>
+
+        <main class="flavor-main">
+            <section class="flavor-hero" aria-labelledby="flavor-page-title">
+                <div>
+                    <p class="top-header">A roll for every moment</p>
+                    <h1 id="flavor-page-title">Meet your new favorite roll.</h1>
+                    <p>Every CinnaRoll starts with soft, buttery dough and a good amount of cinnamon. Find the flavor
+                        that feels like you.</p>
+                </div>
+                <img src="images/TrayOfRolls.jpg" alt="A tray filled with freshly baked cinnamon rolls.">
+            </section>
+
+            <section class="flavor-catalog" aria-label="CinnaRolls flavors">
+                <article class="flavor-feature">
+                    <img src="images/ClassicRoll.jpg" alt="Classic cinnamon roll.">
+                    <div class="flavor-feature-copy">
+                        <p class="eyebrow">The original</p>
+                        <div class="flavor-feature-heading">
+                            <h2>Classic</h2>
+                            <span>$5.50</span>
+                        </div>
+                        <p>Our signature roll is all about the little things done just right. The tender dough, a warm
+                            cinnamon center, and soft cream cheese frosting that is in every spiral.</p>
+                        <p>It's nice, comforting, and always a good idea. Pair it with a hot coffee, bring a box
+                            to a friend, or save the last bite for yourself.</p>
+                        <ul class="flavor-tags" aria-label="Classic flavor notes">
+                            <li>Soft & buttery</li>
+                            <li>Smooth cinnamon</li>
+                            <li>Cream cheese frosting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="flavor-feature">
+                    <img src="images/PecanRoll.jpg" alt="Maple pecan cinnamon roll.">
+                    <div class="flavor-feature-copy">
+                        <p class="eyebrow">A cozy favorite</p>
+                        <div class="flavor-feature-heading">
+                            <h2>Maple Pecan</h2>
+                            <span>$6.50</span>
+                        </div>
+                        <p>Toasty pecans bring a nice crunch to our soft cinnamon roll, while real maple glaze adds a
+                            smooth sweetness that feels made for the mornings.</p>
+                        <p>Each bite balances buttery dough, cinnamon, and nutty maple flavor. It's a lovely
+                            pick for anyone who likes a little texture with their treat.</p>
+                        <ul class="flavor-tags" aria-label="Maple Pecan flavor notes">
+                            <li>Toasted pecans</li>
+                            <li>Maple glaze</li>
+                            <li>Sweet & nutty</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="flavor-feature">
+                    <img src="images/BerryRoll.jpg" alt="Berry cinnamon roll with raspberry glaze.">
+                    <div class="flavor-feature-copy">
+                        <p class="eyebrow">A bright little twist</p>
+                        <div class="flavor-feature-heading">
+                            <h2>Berry</h2>
+                            <span>$6.50</span>
+                        </div>
+                        <p>Our berry roll brings a raspberry finish to the cinnamon swirl. The berry glaze adds a
+                            tart pop that pairs beautifully with the soft, buttery center.</p>
+                        <p>It's fruity and just different enough to make an ordinary afternoon feel like a
+                            celebration.</p>
+                        <ul class="flavor-tags" aria-label="Berry flavor notes">
+                            <li>Raspberry glaze</li>
+                            <li>Sweet & tangy</li>
+                            <li>Soft cinnamon center</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <section class="ingredient-origins" aria-labelledby="ingredient-title">
+                <div class="ingredient-heading">
+                    <h2 id="ingredient-title">A little closer to home.</h2>
+                    <p>We look for ingredients that are fresh, dependable, and thoughtfully sourced. All from the farms
+                        and mills closer to our bakery .</p>
+                </div>
+                <div class="ingredient-grid">
+                    <article>
+                        <span class="ingredient-mark" aria-hidden="true">01</span>
+                        <h3>Flour & grain</h3>
+                        <p>We prioritize flour from Utah and local mills when available, choosing a
+                            dependable everyday staple that gives our dough its soft, tender texture.</p>
+                        <small>Utah & the local mills</small>
+                    </article>
+                    <article>
+                        <span class="ingredient-mark" aria-hidden="true">02</span>
+                        <h3>Dairy & eggs</h3>
+                        <p>Butter, milk, cream cheese, and eggs come from regional suppliers in Utah and neighboring
+                            states, bringing richness to the dough and our signature frosting.</p>
+                        <small>Utah & neighboring states</small>
+                    </article>
+                    <article>
+                        <span class="ingredient-mark" aria-hidden="true">03</span>
+                        <h3>Fruit, nuts & spice</h3>
+                        <p>We seek out nearby fruit and pecan growers when the season allows. Cinnamon comes from
+                            trusted spice suppliers connected to the regions where it is grown.</p>
+                        <small>Local growers & global spice regions</small>
+                    </article>
+                </div>
+                <p class="ingredient-note">Seasonal availability can change what's in the kitchen. Ask our bakery team
+                    if you'd like to know more about a particular ingredient.</p>
+            </section>
+
+            <section class="flavor-cta" aria-labelledby="flavor-cta-title">
+                <p class="eyebrow">Found your favorite?</p>
+                <h2 id="flavor-cta-title">Let's make your day a little sweeter.</h2>
+                <a class="button-link" href="order.html">Order now</a>
+            </section>
+        </main>
+
+        <footer class="site-footer subpage-footer">
+            <div class="newsletter">
+                <h2>A little sweetness in your inbox.</h2>
+                <p>New rolls, fresh recipes, and notes from the bakery.</p>
+                <a class="back-home" href="index.html">Back to CinnaRolls home</a>
+            </div>
+            <nav class="footer-nav" aria-label="Explore">
+                <h2>Explore</h2>
+                <a href="flavors.html" aria-current="page">Flavors</a>
+                <a href="locations.html">Locations</a>
+                <a href="recipes.html">Recipes</a>
+                <a href="about.html">About us</a>
+            </nav>
+            <div class="social-links">
+                <h2>Say hello</h2>
+                <a href="mailto:hello@cinnarolls.com">hello@cinnarolls.com</a>
+                <span>See you soon.</span>
+            </div>
+            <div class="legal">
+                <span>© 2026 CinnaRolls. Copyright stuff.</span>
+                <span>Made fresh in St. George.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
